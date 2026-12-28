@@ -1,0 +1,23 @@
+:root { color-scheme: light dark; --bg: #f5f3fb; --card: #fff; --ink: #1d1b2a; --mute: #6b6880; --off: #d6d3e3; --a: #7c3aed; --b: #ec4899; }
+@media (prefers-color-scheme: dark) { :root { --bg: #14121d; --card: #221f31; --ink: #f4f2ff; --mute: #a8a4c0; --off: #47435c; } }
+body { width: 320px; margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.35 system-ui, 'Segoe UI', sans-serif; }
+header { display: flex; align-items: center; gap: 12px; padding: 16px; color: #fff; background: linear-gradient(135deg, var(--a), var(--b)); }
+header img { border-radius: 12px; box-shadow: 0 4px 14px rgba(0, 0, 0, .25); }
+h1 { margin: 0; font-size: 18px; letter-spacing: -.01em; }
+header p { margin: 2px 0 0; font-size: 12px; opacity: .92; }
+main { display: grid; gap: 8px; padding: 12px; }
+h2 { margin: 8px 4px 0; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--mute); }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 11px 14px; border-radius: 14px; background: var(--card); cursor: pointer; }
+.row b { display: block; font-weight: 600; }
+.row small { display: block; color: var(--mute); font-size: 12px; overflow-wrap: anywhere; }
+.row.main b { font-size: 16px; }
+input[role='switch'] { appearance: none; flex: none; width: 44px; height: 26px; margin: 0; border-radius: 999px; background: var(--off); position: relative; cursor: pointer; transition: background .2s; }
+input[role='switch']::after { content: ''; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, .3); transition: transform .2s; }
+input[role='switch']:checked { background: linear-gradient(135deg, var(--a), var(--b)); }
+input[role='switch']:checked::after { transform: translateX(18px); }
+input:disabled { opacity: .4; cursor: default; }
+input:focus-visible, button:focus-visible { outline: 2px solid var(--a); outline-offset: 2px; }
+button { padding: 11px; border: 0; border-radius: 999px; color: #fff; font: 600 14px system-ui, sans-serif; background: linear-gradient(135deg, var(--a), var(--b)); cursor: pointer; }
+footer { padding: 0 16px 14px; text-align: center; color: var(--mute); font-size: 12px; }
+footer strong { color: var(--ink); font-size: 14px; }
+@media (prefers-reduced-motion: reduce) { input[role='switch'], input[role='switch']::after { transition: none; } }

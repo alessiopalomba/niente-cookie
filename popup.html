@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<title>Niente Cookie</title>
+<link rel="stylesheet" href="popup.css">
+<header>
+  <img src="icons/128.png" alt="" width="44" height="44">
+  <div><h1>Niente Cookie</h1><p id="status" role="status"></p></div>
+</header>
+<main>
+  <label class="row main"><span><b>Attiva</b><small>Su tutti i siti</small></span><input type="checkbox" id="enabled" role="switch"></label>
+  <label class="row"><span><b>Attiva su questo sito</b><small id="site">—</small></span><input type="checkbox" id="here" role="switch"></label>
+  <h2>Opzioni</h2>
+  <label class="row"><span><b>Apri le preferenze</b><small>Se manca «Rifiuta», spegne le voci e salva</small></span><input type="checkbox" id="deep" role="switch"></label>
+  <label class="row"><span><b>Nascondi i soli «Accetta»</b><small>Senza dare consenso</small></span><input type="checkbox" id="hideAcceptOnly" role="switch"></label>
+  <button id="reload" type="button" hidden>Ricarica la pagina per applicare</button>
+</main>
+<footer><strong id="count">0</strong> banner sistemati</footer>
+<script src="popup.js"></script>
+</html>

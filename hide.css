@@ -1,0 +1,6 @@
+/* Known consent banners, hidden before they are painted. Hiding gives no consent. */
+html:not([data-niente-cookie-off]) :is(#onetrust-consent-sdk, #CybotCookiebotDialog, #CybotCookiebotDialogBodyUnderlay, #didomi-host, .qc-cmp2-container, #iubenda-cs-banner, #usercentrics-root, .cmplz-cookiebanner, .cky-consent-container, .cky-overlay, #axeptio_overlay, #BorlabsCookieBox, [id^="sp_message_container"], #cookie-law-info-bar, .cc-window.cc-banner, .osano-cm-window) {
+  display: none !important;
+}
+/* Some banners lock the page scroll while they are open. */
+html:not([data-niente-cookie-off]) body.didomi-popup-open, html.sp-message-open:not([data-niente-cookie-off]), html.sp-message-open:not([data-niente-cookie-off]) body { overflow: auto !important; position: static !important; }
