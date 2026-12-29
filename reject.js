@@ -101,6 +101,8 @@ function run(settings, store) {
   // shortcut: keeps looking while the page changes, every 0.7 s at first and every 3 s after 30 s; measure if a page feels slow.
   const observer = new MutationObserver(() => { timer ??= setTimeout(look, Date.now() - started < 30000 ? 700 : 3000) })
   observer.observe(document, { childList: true, subtree: true })
+  // The settings arrive late: a page already loaded and still would never be looked at.
+  timer = setTimeout(look, 700)
 }
 
 if (typeof module !== 'undefined') {
