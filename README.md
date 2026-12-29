@@ -1,4 +1,7 @@
 # Niente Cookie
+
+[![Test](https://github.com/alessiopalomba/niente-cookie/actions/workflows/test.yml/badge.svg)](https://github.com/alessiopalomba/niente-cookie/actions/workflows/test.yml) ![Chrome Manifest V3](https://img.shields.io/badge/Chrome%20Manifest%20V3-4285f4) ![userscript](https://img.shields.io/badge/userscript-555555)
+
 Nasconde i banner dei cookie e rifiuta. Non preme mai «Accetta». Nessuna richiesta di rete. Salva solo, nel browser, le impostazioni, i siti esclusi e il numero di banner sistemati.
 
 ## Cosa fa, in ordine
